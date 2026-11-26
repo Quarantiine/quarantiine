@@ -56,17 +56,17 @@ on helping college students build academic capability and long-term momentum.
 
 ---
 
-### [EffortList AI](https://www.effortlist.io/about)
+### [AI Map Builder (AIM Builder)](https://create.roblox.com/store/asset/83928077091629/AI-Map-Builder)
 
-**An offline-first AI productivity, scheduling, and academic-workflow platform.**
+**A zero-preset 3D worldbuilding, terrain sculpting, and CSG interior compiler for Roblox Studio.**
 
-- Hybrid scheduling combines LLM reasoning with deterministic recurrence, timezone, and calendar logic
-- Cross-device notifications, recurring-task exceptions, reversible AI actions, booking pages, and public calendars
-- Read-only LTI 1.3 LMS integrations plus a course-scoped AI Study Studio for student workflows
+* Two-stage AI pipeline combines natural-language spatial planning with a zero-token pre-flight validator and deterministic auto-healer
+* Parametric terrain, Shorelines-safe waterways, river-snapped bridges, R15-walkable caverns, Boolean CSG cutouts, and circular-arc swinging doors
+* Non-destructive viewport ghost previews, multi-turn Edit Preview refinements, custom Studio asset attachment, and atomic Ctrl+Z undo
 
-`Next.js` · `TypeScript` · `Firebase` · `Gemini` · `LTI 1.3` · `Stripe`
+`Luau` · `Roblox Studio` · `Gemini` · `Boolean CSG` · `Rojo` · `Lune`
 
-[Explore EffortList AI →](https://www.effortlist.io/about)
+[Explore AI Map Builder →](https://create.roblox.com/store/asset/83928077091629/AI-Map-Builder)
 
 ---
 

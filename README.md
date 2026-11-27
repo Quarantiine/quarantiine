@@ -40,7 +40,7 @@ on helping college students build academic capability and long-term momentum.
 
 ---
 
-### [Sovereign Simulator](https://www.curseforge.com/minecraft/mc-mods/sovereign-simulator)
+### [Sovereign Simulator](https://sovereign-simulator.vercel.app/)
 
 **A tactical real-time-strategy and AI agents mod for Minecraft 1.21.**
 
